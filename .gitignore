@@ -1,0 +1,29 @@
+# Local Python environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+
+# Data and third-party model checkout
+/LOLdataset/
+/data/
+/datasets/
+/Retinexformer/
+/pretrained_weights/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Large numerical maps and local archives
+*.npz
+*.npy
+*.zip
+
+# Fresh verification / reproduction runs
+/results/*_smoke*/
+/results/*_check*/
+/results/*_reproduction*/
+/results/*_reanalysis*/

@@ -1,9 +1,11 @@
 from PIL import Image
+from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-low_path = "LOLdataset/eval15/low/1.png"
-high_path = "LOLdataset/eval15/high/1.png"
+dataset_dir = Path(__file__).resolve().parent.parent / "LOLdataset" / "eval15"
+low_path = dataset_dir / "low" / "1.png"
+high_path = dataset_dir / "high" / "1.png"
 
 low_image = Image.open(low_path)
 high_image = Image.open(high_path)

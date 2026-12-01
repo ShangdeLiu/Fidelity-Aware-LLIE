@@ -1,0 +1,141 @@
+{
+  "integrity_checks": "passed",
+  "summary_CIs_reconstructed": 108,
+  "paired_CIs_reconstructed": 18,
+  "input_files": {
+    "experiment03_final_check.zip": "eb4a5771d2958aaf00cf40997c8c984548580f17983023b8e65e0ae014e2c57f",
+    "summary(1).csv": "c1f7066188128dc0ea370744bbb2271171d69407677cb02692a1b6a109301733",
+    "paired_model_differences.csv": "cca3b0034c55f3867aad24d63f398d98c897dcb766c9c7c22a4932ae73dde7ac",
+    "quality_by_image.csv": "16679e917db79f0941dd60780a260cc022df46e768885cf3d80098b913b1464c"
+  },
+  "manifest": {
+    "status": "completed",
+    "experiment": "EC601-03-v1",
+    "script_sha256": "492cad84d094933ca6c7ffc4527ce4bf697820412e3eecb84d67f9bb66237024",
+    "n_images": 15,
+    "n_model_perturbation_trials": 270
+  },
+  "models": {
+    "gamma": {
+      "gamma": 0.4,
+      "device": "numpy-cpu"
+    },
+    "retinexformer": {
+      "device": "mps",
+      "torch": "2.15.0",
+      "weights_sha256": "9b4810dc51322fab70be8658ee0ad1df64a54aa814497b7849767baa2ff32cd1",
+      "repo_commit": "2dd9ae05f34a34e2df3b955f743215ac3cda0f82",
+      "repo_dirty": false,
+      "arch_sha256": "1567c89d55285a3c1a4d4ca33f288b1fd98dc6b6bbdf971eda02d745f9087631",
+      "config_sha256": "a79b14dee5907708a1e81d4832b68c39adb12f0ca9f958e13c58590c5d9c46da",
+      "network_g": {
+        "in_channels": 3,
+        "out_channels": 3,
+        "n_feat": 40,
+        "stage": 1,
+        "num_blocks": [
+          1,
+          2,
+          2
+        ]
+      },
+      "output_clip": [
+        0,
+        1
+      ],
+      "GT_mean": false,
+      "self_ensemble": false
+    }
+  },
+  "heterogeneity": [
+    {
+      "model": "gamma",
+      "n_images": 15,
+      "positive": 8,
+      "negative": 7,
+      "mean": 0.006081755794106797,
+      "median": 0.0017269033664190031,
+      "mean_abs_r": 0.02329001395181448,
+      "sd_images": 0.028754818974858015,
+      "min": -0.045777525208291,
+      "max": 0.058166725675524035,
+      "mean_sd_seeds": 0.001423348477963607,
+      "max_sd_seeds": 0.0031438214432800175,
+      "leave_one_out_mean_min": 0.002361400802576995,
+      "leave_one_out_mean_max": 0.009785990151420926
+    },
+    {
+      "model": "retinexformer",
+      "n_images": 15,
+      "positive": 7,
+      "negative": 8,
+      "mean": 0.007338563457934476,
+      "median": -0.002521571234802584,
+      "mean_abs_r": 0.06037679831672811,
+      "sd_images": 0.07815073642082486,
+      "min": -0.11524879424545424,
+      "max": 0.16586805012955708,
+      "mean_sd_seeds": 0.0041815740958757504,
+      "max_sd_seeds": 0.018701955049638955,
+      "leave_one_out_mean_min": -0.003984971304324281,
+      "leave_one_out_mean_max": 0.016094803293890812
+    }
+  ],
+  "clipping": [
+    {
+      "sigma": 0.005,
+      "input_clip_mean": 0.05007070987654321,
+      "input_clip_min_image": 0.0023662037037037037,
+      "input_clip_max_image": 0.13638611111111112,
+      "actual_rms_mean": 0.004853993949331694,
+      "actual_rms_over_nominal": 0.9707987898663388,
+      "retinexformer_perturbed_output_clip_mean": 0.0021229012541476144,
+      "interior_pixel_fraction_mean": 0.6900016666666666,
+      "interior_pixel_fraction_min": 0.3766375,
+      "interior_pixel_fraction_max": 0.9692125
+    },
+    {
+      "sigma": 0.01,
+      "input_clip_mean": 0.07095191358024693,
+      "input_clip_min_image": 0.005175925925925926,
+      "input_clip_max_image": 0.17957453703703705,
+      "actual_rms_mean": 0.009561380042696669,
+      "actual_rms_over_nominal": 0.9561380042696669,
+      "retinexformer_perturbed_output_clip_mean": 0.0030350308039992853,
+      "interior_pixel_fraction_mean": 0.5597502777777776,
+      "interior_pixel_fraction_min": 0.19005833333333333,
+      "interior_pixel_fraction_max": 0.8974666666666666
+    },
+    {
+      "sigma": 0.02,
+      "input_clip_mean": 0.10662222222222223,
+      "input_clip_min_image": 0.016854629629629633,
+      "input_clip_max_image": 0.23591527777777777,
+      "actual_rms_mean": 0.018630393846720352,
+      "actual_rms_over_nominal": 0.9315196923360176,
+      "retinexformer_perturbed_output_clip_mean": 0.0045157716140844665,
+      "interior_pixel_fraction_mean": 0.30946833333333335,
+      "interior_pixel_fraction_min": 0.003554166666666667,
+      "interior_pixel_fraction_max": 0.6920833333333334
+    }
+  ],
+  "quality": {
+    "gamma": {
+      "mae_rgb": 0.18397660478949546,
+      "psnr_rgb": 14.586176386540009,
+      "base_output_clip_fraction": 0.0
+    },
+    "retinexformer": {
+      "mae_rgb": 0.0468282412737608,
+      "psnr_rgb": 25.15538344743961,
+      "base_output_clip_fraction": 0.0024525000176254252
+    }
+  },
+  "interpretation": [
+    "Primary adjusted mean associations are near zero with CIs spanning zero.",
+    "Retinexformer primary per-image adjusted correlations include positive and negative associations.",
+    "Clipping is measured; the analysis does not isolate its causal contribution.",
+    "Three-seed scalar variation does not establish pixelwise sensitivity-map repeatability.",
+    "No CPU/MPS numerical-equivalence or raw-data alignment audit is claimed."
+  ]
+}
